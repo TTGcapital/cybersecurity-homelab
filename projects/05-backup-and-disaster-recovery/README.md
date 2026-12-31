@@ -86,7 +86,7 @@ The job itself was healthy. The real problem was that nothing reported the gap, 
 
 ## Troubleshooting
 
-Access problems met during the project are recorded in [Lost credentials during a restore test](../../troubleshooting/lost-credentials-during-restore.md).
+Access problems met during the project are recorded in [Lost credentials during a restore test](../../troubleshooting/lost-access-during-restore.md).
 
 ## What I learned
 

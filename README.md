@@ -40,7 +40,7 @@ See the [network architecture](architecture/network-architecture.md) and [asset 
 
 - [Ubuntu had no IPv4 address](troubleshooting/ubuntu-network-dhcp.md)
 - [Omar could not access the shared directory](troubleshooting/missing-group-membership.md)
-- [Lost credentials during a restore test](troubleshooting/lost-credentials-during-restore.md)
+- [Lost credentials during a restore test](troubleshooting/lost-access-during-restore.md)
 
 ## Skills demonstrated
 
