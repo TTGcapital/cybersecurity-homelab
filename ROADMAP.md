@@ -8,7 +8,8 @@
 - [x] Configure a stable Ubuntu server address
 - [x] Implement Linux role-based file permissions
 - [ ] Inventory the Acer server and select its role
-- [ ] Configure backups and perform a restore test
+- [x] Configure backups and perform a restore test
+- [ ] Alert on missed backups and automate the off-host copy
 - [ ] Add service health and capacity monitoring
 - [ ] Build internal DNS naming
 - [ ] Add Windows client/server systems if capacity permits

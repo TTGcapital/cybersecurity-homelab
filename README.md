@@ -33,16 +33,18 @@ See the [network architecture](architecture/network-architecture.md) and [asset 
 | [02 — Ubuntu recovery](projects/02-ubuntu-server-recovery/README.md) | Recovery, Netplan, SSH, hostname, reservation and snapshot |
 | [03 — Linux RBAC](projects/03-linux-rbac/README.md) | Users, groups, setgid directories and access tests |
 | [04 — SSH logging and monitoring](projects/04-ssh-logging-and-monitoring/README.md) | Authentication-log investigation, failed-login detection and Bash automation |
+| [05 — Backup and disaster recovery](projects/05-backup-and-disaster-recovery/README.md) | Tested restore, off-host copy, nightly schedule and a missed-backup finding |
 | [Privilege escalation lab](labs/lab-04-privilege-escalation.md) | Existing authorised security-testing write-up |
 
 ## Troubleshooting records
 
 - [Ubuntu had no IPv4 address](troubleshooting/ubuntu-network-dhcp.md)
 - [Omar could not access the shared directory](troubleshooting/missing-group-membership.md)
+- [Lost credentials during a restore test](troubleshooting/lost-credentials-during-restore.md)
 
 ## Skills demonstrated
 
-- Proxmox virtualisation and snapshots
+- Proxmox virtualisation, snapshots, backups and tested restores
 - pfSense routing, DHCP and network isolation
 - Linux recovery and server administration
 - Netplan and layered network troubleshooting
@@ -53,7 +55,7 @@ See the [network architecture](architecture/network-architecture.md) and [asset 
 
 ## Hardware and constraints
 
-Approximately AUD $180: refurbished Intel Core i5-3470 desktop, 8 GB RAM, 128 GB SSD, old router and 2018 MacBook Pro. Limited RAM is handled by running only the VMs needed for each task.
+Approximately AUD $180: refurbished Intel Core i5-3470 desktop, 8 GB RAM, 256 GB SSD, old router and 2018 MacBook Pro. Limited RAM is handled by running only the VMs needed for each task.
 
 ## Documentation standard
 
